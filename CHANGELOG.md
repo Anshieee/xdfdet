@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.2.0](https://github.com/mertkayacs/xdfdet/compare/v1.1.2...v1.2.0) (2026-12-23)
+
+
+### Features
+
+* **cli:** save video predictions with --out ([#61](https://github.com/mertkayacs/xdfdet/issues/61)) ([d3151cf](https://github.com/mertkayacs/xdfdet/commit/d3151cf472300d5dc81a990060aafec25297ad0c))
+* **cli:** support CSV output for evaluation metrics ([#63](https://github.com/mertkayacs/xdfdet/issues/63)) ([f26c6b8](https://github.com/mertkayacs/xdfdet/commit/f26c6b8c790421ec9eed6dbce3f767bb563dc4fc))
+* **crop:** add a --frames option ([#60](https://github.com/mertkayacs/xdfdet/issues/60)) ([d6ab10e](https://github.com/mertkayacs/xdfdet/commit/d6ab10eccb84a53722affcc558c9066d7e22e911))
+
+
+### Bug Fixes
+
+* **cli:** discover all supported video extensions when cropping ([#62](https://github.com/mertkayacs/xdfdet/issues/62)) ([c13a274](https://github.com/mertkayacs/xdfdet/commit/c13a27418c5e6632c884aab6f57d70539f3393aa))
+
+
+### Documentation
+
+* **contributing:** welcome big pull requests ([96a8f78](https://github.com/mertkayacs/xdfdet/commit/96a8f78ee91373704ce1e21fe094a6ca691f8af1))
+
 ## [1.1.2](https://github.com/mertkayacs/xdfdet/compare/v1.1.1...v1.1.2) (2026-12-19)
 
 
